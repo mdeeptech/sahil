@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAHIL ENTERPRISES LED SIGN BOARD | Premium LED Sign Board in Guwahati</title>
+  <meta name="description" content="SAHIL ENTERPRISES LED SIGN BOARD delivers premium LED Sign Board Guwahati solutions, Shop Branding Guwahati services, ACP Cladding Guwahati, and Neon Sign Guwahati installations with fast turnaround." />
+  <meta name="keywords" content="Sign Board in Guwahati, LED Sign Board Guwahati, Shop Branding Guwahati, ACP Cladding Guwahati, Neon Sign Guwahati" />
+  <meta name="author" content="SAHIL ENTERPRISES LED SIGN BOARD" />
+  <meta name="theme-color" content="#0b1220" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ["Inter", "sans-serif"],
+          },
+          colors: {
+            brand: {
+              dark: "#0b1220",
+              darker: "#060a12",
+              gold: "#d4af37",
+              light: "#f8fafc",
+            },
+          },
+          boxShadow: {
+            glow: "0 10px 25px rgba(212, 175, 55, 0.25)",
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    :root {
+      --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .section-fade {
+      animation: fadeUp 700ms ease-out both;
+    }
+    .reveal-init {
+      opacity: 0;
+      transform: translateY(24px) scale(0.985);
+      transition: opacity 700ms var(--ease-premium), transform 700ms var(--ease-premium);
+      will-change: opacity, transform;
+    }
+    .reveal-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+    .lift-card {
+      transition: transform 350ms var(--ease-premium), box-shadow 350ms var(--ease-premium), border-color 350ms var(--ease-premium);
+    }
+    .lift-card:hover {
+      transform: translateY(-6px);
+    }
+    .cta-pulse {
+      animation: ctaPulse 2.6s ease-in-out infinite;
+    }
+    .hero-bg-shell {
+      animation: heroBgLiftIn 1.1s var(--ease-premium) both;
+      will-change: transform, opacity;
+    }
+    .hero-bg-motion {
+      transform-origin: center;
+      animation: heroZoomPan 18s ease-in-out infinite alternate;
+      will-change: transform;
+    }
+    .hero-ambient {
+      background: radial-gradient(circle at 18% 30%, rgba(212, 175, 55, 0.2), transparent 40%),
+        radial-gradient(circle at 82% 20%, rgba(59, 130, 246, 0.15), transparent 36%);
+      mix-blend-mode: screen;
+      animation: ambientDrift 12s ease-in-out infinite alternate;
+      pointer-events: none;
+    }
+    .hero-item {
+      opacity: 0;
+      transform: translateY(14px);
+      animation: heroItemIn 650ms var(--ease-premium) forwards;
+    }
+    .hero-item-1 { animation-delay: 120ms; }
+    .hero-item-2 { animation-delay: 220ms; }
+    .hero-item-3 { animation-delay: 320ms; }
+    .hero-item-4 { animation-delay: 420ms; }
+    .hero-item-5 { animation-delay: 520ms; }
+    .hero-badge-float {
+      animation: badgeFloat 4s ease-in-out infinite;
+    }
+    .hero-readable {
+      text-shadow: 0 3px 14px rgba(0, 0, 0, 0.55);
+    }
+    .glass-liquid {
+      position: relative;
+      overflow: hidden;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.05));
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25), 0 10px 24px rgba(0, 0, 0, 0.22);
+    }
+    .glass-liquid::before {
+      content: "";
+      position: absolute;
+      top: -120%;
+      left: -40%;
+      width: 70%;
+      height: 340%;
+      transform: rotate(18deg);
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+      animation: liquidSweep 4.8s ease-in-out infinite;
+      pointer-events: none;
+    }
+    .nav-link-animated {
+      position: relative;
+    }
+    .nav-link-animated::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -5px;
+      width: 100%;
+      height: 2px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #d4af37, #f4dc8f);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 300ms var(--ease-premium);
+    }
+    .nav-link-animated:hover::after {
+      transform: scaleX(1);
+    }
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    @keyframes ctaPulse {
+      0%,
+      100% {
+        box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.25);
+      }
+      50% {
+        box-shadow: 0 0 0 10px rgba(212, 175, 55, 0);
+      }
+    }
+    @keyframes heroZoomPan {
+      0% { transform: scale(1.03) translate3d(0, 0, 0); }
+      100% { transform: scale(1.09) translate3d(-1.2%, -0.6%, 0); }
+    }
+    @keyframes heroBgLiftIn {
+      0% { opacity: 0.85; transform: translateY(18px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes ambientDrift {
+      0% { transform: translateX(0); opacity: 0.55; }
+      100% { transform: translateX(14px); opacity: 0.85; }
+    }
+    @keyframes heroItemIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    @keyframes badgeFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+    }
+    @keyframes liquidSweep {
+      0%, 15% { transform: translateX(-120%) rotate(18deg); opacity: 0; }
+      35% { opacity: 1; }
+      55% { transform: translateX(190%) rotate(18deg); opacity: 0; }
+      100% { transform: translateX(190%) rotate(18deg); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .section-fade,
+      .reveal-init,
+      .lift-card,
+      .cta-pulse,
+      .hero-bg-shell,
+      .hero-bg-motion,
+      .hero-ambient,
+      .hero-item,
+      .hero-badge-float,
+      .glass-liquid::before {
+        animation: none !important;
+        transition: none !important;
+        transform: none !important;
+        opacity: 1 !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-brand-dark text-brand-light antialiased selection:bg-brand-gold/30">
+  <a href="https://wa.me/916001513483?text=Hello%20I%20want%20a%20sign%20board" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-[70] inline-flex items-center gap-2 rounded-full bg-[#25D366] px-4 py-3 text-sm font-semibold text-white shadow-xl transition hover:scale-105 hover:shadow-2xl focus:outline-none focus:ring-2 focus:ring-white/70">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.87 11.87 0 0 0 12.01 0C5.38 0 .01 5.37.01 12c0 2.12.55 4.2 1.6 6.03L0 24l6.15-1.6A11.96 11.96 0 0 0 12 24h.01c6.62 0 11.99-5.37 11.99-12a11.9 11.9 0 0 0-3.48-8.52zm-8.5 18.5h-.01a9.95 9.95 0 0 1-5.08-1.39l-.36-.21-3.65.95.97-3.56-.24-.37A9.94 9.94 0 0 1 2.03 12C2.03 6.5 6.5 2.03 12 2.03S21.98 6.5 21.98 12s-4.47 9.98-9.96 9.98zm5.47-7.48c-.3-.15-1.76-.87-2.03-.97-.27-.1-.46-.15-.66.15-.2.3-.76.97-.93 1.16-.17.2-.34.22-.64.08-.3-.15-1.25-.46-2.38-1.46-.88-.78-1.47-1.74-1.64-2.04-.17-.3-.02-.46.13-.61.13-.13.3-.34.44-.5.15-.17.2-.3.3-.5.1-.2.05-.38-.03-.53-.07-.15-.66-1.58-.9-2.16-.24-.57-.49-.49-.66-.5h-.57c-.2 0-.53.08-.8.38s-1.05 1.03-1.05 2.5 1.08 2.88 1.23 3.08c.15.2 2.13 3.25 5.15 4.56.72.31 1.28.5 1.72.64.72.23 1.37.2 1.88.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.08-.12-.28-.2-.58-.35z" />
+    </svg>
+    WhatsApp
+  </a>
+
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-brand-darker/90 backdrop-blur">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8" aria-label="Primary Navigation">
+      <a href="#home" class="flex items-center gap-3">
+        <img src="assets/logo/logo.png" onerror="this.onerror=null;this.src='assets/logo/logo.jpg';" alt="SAHIL ENTERPRISES LED SIGN BOARD logo" class="h-11 w-11 rounded-full object-cover ring-2 ring-brand-gold/70" loading="eager" />
+        <span class="text-sm font-bold leading-tight sm:text-base">SAHIL ENTERPRISES<br /><span class="text-brand-gold">LED SIGN BOARD</span></span>
+      </a>
+
+      <button id="menuBtn" class="rounded-md p-2 text-white md:hidden" aria-controls="mobileMenu" aria-expanded="false" aria-label="Toggle menu">
+        <svg xmlns="http://www.w3.org/2000/svg" id="menuIcon" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+
+      <ul class="hidden items-center gap-8 text-sm font-medium md:flex">
+        <li><a href="#home" class="nav-link-animated transition hover:text-brand-gold">Home</a></li>
+        <li><a href="#services" class="nav-link-animated transition hover:text-brand-gold">Services</a></li>
+        <li><a href="#works" class="nav-link-animated transition hover:text-brand-gold">Works</a></li>
+        <li><a href="#contact" class="nav-link-animated transition hover:text-brand-gold">Contact</a></li>
+      </ul>
+
+      <a href="tel:+916001513483" class="cta-pulse hidden rounded-full bg-brand-gold px-5 py-2 text-sm font-semibold text-brand-darker transition hover:-translate-y-0.5 hover:shadow-glow md:inline-flex">
+        Call Now
+      </a>
+    </nav>
+
+    <div id="mobileMenu" class="hidden border-t border-white/10 bg-brand-darker md:hidden">
+      <ul class="space-y-1 px-4 py-3 text-sm font-medium">
+        <li><a href="#home" class="block rounded px-2 py-2 hover:bg-white/5">Home</a></li>
+        <li><a href="#services" class="block rounded px-2 py-2 hover:bg-white/5">Services</a></li>
+        <li><a href="#works" class="block rounded px-2 py-2 hover:bg-white/5">Works</a></li>
+        <li><a href="#contact" class="block rounded px-2 py-2 hover:bg-white/5">Contact</a></li>
+        <li class="pt-2">
+          <a href="tel:+916001513483" class="inline-flex w-full justify-center rounded-full bg-brand-gold px-5 py-2 font-semibold text-brand-darker">Call Now</a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="relative isolate overflow-hidden">
+      <div class="hero-bg-shell absolute inset-0 -z-20">
+        <img id="heroBanner" src="assets/banner/banner.jpg" alt="Premium LED sign board installation banner" class="hero-bg-motion h-full w-full object-cover" />
+      </div>
+      <div class="absolute inset-0 -z-10 bg-gradient-to-br from-brand-darker/95 via-brand-dark/90 to-brand-dark/86"></div>
+      <div class="hero-ambient absolute inset-0 -z-10"></div>
+      <div class="mx-auto max-w-7xl px-4 py-24 sm:px-6 sm:py-28 lg:px-8 lg:py-36">
+        <div class="max-w-3xl section-fade">
+          <p class="hero-item hero-item-1 mb-4 inline-flex rounded-full border border-brand-gold/50 bg-brand-gold/10 px-4 py-1 text-xs font-semibold uppercase tracking-wider text-brand-gold">Sign Board in Guwahati</p>
+          <h1 class="hero-item hero-item-2 hero-readable text-3xl font-extrabold leading-tight text-white sm:text-5xl">
+            Premium LED Sign Boards &amp; Shop Branding in Guwahati
+          </h1>
+          <p class="hero-item hero-item-3 hero-readable mt-5 text-base text-slate-200 sm:text-lg">
+            Best Price | Fast Installation | Custom Designs
+          </p>
+          <p class="hero-item hero-item-4 hero-readable mt-4 max-w-2xl text-slate-300">
+            SAHIL ENTERPRISES LED SIGN BOARD delivers high-impact storefront branding for businesses across Guwahati, including LED Display Board, ACP Cladding, and Neon Sign solutions.
+          </p>
+          <div class="hero-item hero-item-5 mt-8 flex flex-wrap items-center gap-3">
+            <a href="tel:+916001513483" class="cta-pulse inline-flex items-center rounded-full bg-brand-gold px-6 py-3 text-sm font-semibold text-brand-darker transition hover:-translate-y-0.5 hover:shadow-glow">
+              Call Now
+            </a>
+            <a href="https://wa.me/916001513483?text=Hello%20I%20want%20a%20sign%20board" target="_blank" rel="noopener noreferrer" class="inline-flex items-center rounded-full border border-white/30 bg-white/10 px-6 py-3 text-sm font-semibold text-white transition hover:border-brand-gold hover:text-brand-gold">
+              WhatsApp Now
+            </a>
+          </div>
+          <div class="hero-item hero-item-5 mt-8 grid max-w-xl grid-cols-1 gap-3 text-sm text-slate-200 sm:grid-cols-3">
+            <div class="glass-liquid hero-badge-float rounded-lg border border-white/15 bg-white/5 px-3 py-2">Trusted Local Team</div>
+            <div class="glass-liquid hero-badge-float rounded-lg border border-white/15 bg-white/5 px-3 py-2 [animation-delay:0.2s]">Quick Turnaround</div>
+            <div class="glass-liquid hero-badge-float rounded-lg border border-white/15 bg-white/5 px-3 py-2 [animation-delay:0.4s]">Premium Finish</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div class="grid gap-8 rounded-2xl border border-white/10 bg-white/[0.02] p-8 lg:grid-cols-[1.2fr_1fr]">
+        <div class="section-fade">
+          <h2 class="text-2xl font-bold sm:text-3xl">About SAHIL ENTERPRISES</h2>
+          <p class="mt-4 text-slate-300">
+            We are a Guwahati-based specialist in premium commercial signage and shop branding. From LED Sign Board Guwahati projects to ACP Cladding Guwahati and custom neon branding, we deliver durable quality with modern design.
+          </p>
+          <p class="mt-3 text-slate-300">
+            Our process focuses on understanding your business visibility goals, offering tailored design concepts, and ensuring fast, precise installation that gets your storefront noticed.
+          </p>
+        </div>
+        <div class="section-fade rounded-xl border border-brand-gold/30 bg-brand-gold/10 p-6">
+          <h3 class="text-lg font-semibold text-brand-gold">Why businesses call us first</h3>
+          <ul class="mt-4 space-y-3 text-sm text-slate-100">
+            <li>Premium materials and finish</li>
+            <li>Fast site visits and installation</li>
+            <li>Custom branding with modern aesthetics</li>
+            <li>Local expertise for Guwahati market</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="bg-white/[0.02] py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-10 text-center section-fade">
+          <h2 class="text-2xl font-bold sm:text-3xl">Our Services</h2>
+          <p class="mx-auto mt-3 max-w-2xl text-slate-300">Complete sign board and shop branding solutions for every business type.</p>
+        </div>
+        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          <article class="group rounded-xl border border-white/10 bg-brand-darker p-5 transition hover:-translate-y-1 hover:border-brand-gold/70 hover:shadow-glow">
+            <div class="mb-3 text-brand-gold">💡</div>
+            <h3 class="font-semibold">LED Display Board</h3>
+            <p class="mt-2 text-sm text-slate-300">Eye-catching LED boards for maximum day and night visibility.</p>
+          </article>
+          <article class="group rounded-xl border border-white/10 bg-brand-darker p-5 transition hover:-translate-y-1 hover:border-brand-gold/70 hover:shadow-glow">
+            <div class="mb-3 text-brand-gold">🧱</div>
+            <h3 class="font-semibold">ACP Cladding</h3>
+            <p class="mt-2 text-sm text-slate-300">Modern facade cladding for a premium and durable storefront look.</p>
+          </article>
+          <article class="group rounded-xl border border-white/10 bg-brand-darker p-5 transition hover:-translate-y-1 hover:border-brand-gold/70 hover:shadow-glow">
+            <div class="mb-3 text-brand-gold">🔠</div>
+            <h3 class="font-semibold">Acrylic &amp; SS Letter</h3>
+            <p class="mt-2 text-sm text-slate-300">Elegant, high-finish channel letters tailored to your brand identity.</p>
+          </article>
+          <article class="group rounded-xl border border-white/10 bg-brand-darker p-5 transition hover:-translate-y-1 hover:border-brand-gold/70 hover:shadow-glow">
+            <div class="mb-3 text-brand-gold">🪧</div>
+            <h3 class="font-semibold">Flex Board</h3>
+            <p class="mt-2 text-sm text-slate-300">Cost-effective branding with clear visuals and weather-resistant print.</p>
+          </article>
+          <article class="group rounded-xl border border-white/10 bg-brand-darker p-5 transition hover:-translate-y-1 hover:border-brand-gold/70 hover:shadow-glow">
+            <div class="mb-3 text-brand-gold">📍</div>
+            <h3 class="font-semibold">Clip-On Board</h3>
+            <p class="mt-2 text-sm text-slate-300">Easy-to-mount signage options for compact and adaptable branding.</p>
+          </article>
+          <article class="group rounded-xl border border-white/10 bg-brand-darker p-5 transition hover:-translate-y-1 hover:border-brand-gold/70 hover:shadow-glow">
+            <div class="mb-3 text-brand-gold">✨</div>
+            <h3 class="font-semibold">Glow Sign</h3>
+            <p class="mt-2 text-sm text-slate-300">High-visibility illuminated signs designed to attract more walk-ins.</p>
+          </article>
+          <article class="group rounded-xl border border-white/10 bg-brand-darker p-5 transition hover:-translate-y-1 hover:border-brand-gold/70 hover:shadow-glow sm:col-span-2 lg:col-span-1">
+            <div class="mb-3 text-brand-gold">⚡</div>
+            <h3 class="font-semibold">Neon Sign</h3>
+            <p class="mt-2 text-sm text-slate-300">Stylish custom neon sign Guwahati designs for bold branding impact.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="why-us" class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div class="mb-10 text-center section-fade">
+        <h2 class="text-2xl font-bold sm:text-3xl">Why Choose Us</h2>
+      </div>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="rounded-xl border border-white/10 bg-white/[0.02] p-5">💰 Best Price Guarantee</div>
+        <div class="rounded-xl border border-white/10 bg-white/[0.02] p-5">🚀 Fast Installation</div>
+        <div class="rounded-xl border border-white/10 bg-white/[0.02] p-5">🏆 Premium Quality</div>
+        <div class="rounded-xl border border-white/10 bg-white/[0.02] p-5">🎨 Custom Design</div>
+        <div class="rounded-xl border border-white/10 bg-white/[0.02] p-5">👷 Experienced Team</div>
+        <div class="rounded-xl border border-white/10 bg-white/[0.02] p-5">📍 Local Service in Guwahati</div>
+      </div>
+    </section>
+
+    <section id="works" class="bg-white/[0.02] py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-10 text-center section-fade">
+          <h2 class="text-2xl font-bold sm:text-3xl">Our Work</h2>
+          <p class="mt-3 text-slate-300">Recent sign board and shop branding projects.</p>
+        </div>
+        <div class="grid gap-4 sm:grid-cols-2">
+          <button class="lightbox-trigger group overflow-hidden rounded-xl border border-white/10" data-image="assets/works/657366339_122101433684915226_4932769291893699307_n.jpg">
+            <img src="assets/works/657366339_122101433684915226_4932769291893699307_n.jpg" alt="LED sign board project in Guwahati - work 1" class="h-72 w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" />
+          </button>
+          <button class="lightbox-trigger group overflow-hidden rounded-xl border border-white/10" data-image="assets/works/689170920_122110574162915226_5437838139915261116_n.jpg">
+            <img src="assets/works/689170920_122110574162915226_5437838139915261116_n.jpg" alt="Shop branding Guwahati installation - work 2" class="h-72 w-full object-cover transition duration-500 group-hover:scale-105" loading="lazy" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div class="mb-10 text-center section-fade">
+        <h2 class="text-2xl font-bold sm:text-3xl">Client Testimonials</h2>
+      </div>
+      <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <article class="rounded-xl border border-white/10 bg-white/[0.02] p-6">
+          <p class="text-slate-300">"Very professional team. Our LED board was installed quickly and looks premium."</p>
+          <p class="mt-4 font-semibold text-brand-gold">- Retail Shop Owner, Guwahati</p>
+        </article>
+        <article class="rounded-xl border border-white/10 bg-white/[0.02] p-6">
+          <p class="text-slate-300">"Best price and excellent finishing for ACP cladding and acrylic letters."</p>
+          <p class="mt-4 font-semibold text-brand-gold">- Restaurant Manager, Guwahati</p>
+        </article>
+        <article class="rounded-xl border border-white/10 bg-white/[0.02] p-6">
+          <p class="text-slate-300">"From design to final fitting, everything was smooth and on time."</p>
+          <p class="mt-4 font-semibold text-brand-gold">- Showroom Owner, Assam</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="bg-brand-gold py-14 text-brand-darker">
+      <div class="mx-auto max-w-5xl px-4 text-center sm:px-6 lg:px-8">
+        <h2 class="text-2xl font-extrabold sm:text-4xl">Need a Sign Board for Your Shop?</h2>
+        <p class="mx-auto mt-3 max-w-2xl text-sm sm:text-base">Call now for a quick quote and site visit in Guwahati. We respond fast on WhatsApp.</p>
+        <div class="mt-7 flex flex-wrap justify-center gap-3">
+          <a href="tel:+916001513483" class="rounded-full bg-brand-darker px-6 py-3 text-sm font-semibold text-white transition hover:bg-black">Call Now</a>
+          <a href="https://wa.me/916001513483?text=Hello%20I%20want%20a%20sign%20board" target="_blank" rel="noopener noreferrer" class="rounded-full border border-brand-darker px-6 py-3 text-sm font-semibold transition hover:bg-brand-darker hover:text-white">
+            WhatsApp Now
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div class="grid gap-8 lg:grid-cols-2">
+        <div class="section-fade">
+          <h2 class="text-2xl font-bold sm:text-3xl">Contact Us</h2>
+          <p class="mt-3 text-slate-300">Looking for reliable sign board services? Send your details and we will call you back.</p>
+          <form id="contactForm" class="mt-6 space-y-4" novalidate>
+            <div>
+              <label for="name" class="mb-1 block text-sm font-medium">Name</label>
+              <input type="text" id="name" name="name" class="w-full rounded-lg border border-white/15 bg-white/5 px-4 py-3 text-white placeholder:text-slate-400 focus:border-brand-gold focus:outline-none" placeholder="Your full name" required />
+            </div>
+            <div>
+              <label for="phone" class="mb-1 block text-sm font-medium">Phone</label>
+              <input type="tel" id="phone" name="phone" class="w-full rounded-lg border border-white/15 bg-white/5 px-4 py-3 text-white placeholder:text-slate-400 focus:border-brand-gold focus:outline-none" placeholder="Your phone number" required />
+            </div>
+            <div>
+              <label for="message" class="mb-1 block text-sm font-medium">Message</label>
+              <textarea id="message" name="message" rows="4" class="w-full rounded-lg border border-white/15 bg-white/5 px-4 py-3 text-white placeholder:text-slate-400 focus:border-brand-gold focus:outline-none" placeholder="What type of sign board do you need?" required></textarea>
+            </div>
+            <p id="formFeedback" class="hidden text-sm"></p>
+            <button type="submit" class="cta-pulse rounded-full bg-brand-gold px-6 py-3 text-sm font-semibold text-brand-darker transition hover:-translate-y-0.5 hover:shadow-glow">Send Enquiry</button>
+          </form>
+
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="tel:+916001513483" class="rounded-full border border-white/20 px-5 py-2 text-sm font-semibold transition hover:border-brand-gold hover:text-brand-gold">Call: +91 6001513483</a>
+            <a href="https://wa.me/916001513483?text=Hello%20I%20want%20a%20sign%20board" target="_blank" rel="noopener noreferrer" class="rounded-full border border-white/20 px-5 py-2 text-sm font-semibold transition hover:border-brand-gold hover:text-brand-gold">WhatsApp Chat</a>
+          </div>
+        </div>
+        <div class="section-fade rounded-2xl border border-white/10 bg-white/[0.02] p-6">
+          <h3 class="text-lg font-semibold">Our Location</h3>
+          <p class="mt-2 text-sm text-slate-300">SAHIL ENTERPRISES LED SIGN BOARD, Guwahati, Assam, India</p>
+          <div class="mt-4 overflow-hidden rounded-xl border border-white/20 bg-brand-darker">
+            <iframe
+              title="SAHIL ENTERPRISES LED SIGN BOARD location map"
+              src="https://www.google.com/maps?q=26.18266,91.74522&z=15&output=embed"
+              class="h-64 w-full"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <a
+              href="https://www.google.com/maps/dir/?api=1&destination=26.18266,91.74522&travelmode=driving"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex rounded-full bg-brand-gold px-4 py-2 text-xs font-semibold text-brand-darker transition hover:shadow-glow"
+            >
+              Get Directions
+            </a>
+            <a
+              href="https://www.google.com/maps/dir/26.115568,91.7274624/26.18266,91.74522/@26.1489779,91.7210438,13z/data=!3m1!4b1!4m4!4m3!1m1!4e1!1m0?entry=ttu&g_ep=EgoyMDI2MDQyOS4wIKXMDSoASAFQAw%3D%3D"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex rounded-full border border-white/20 px-4 py-2 text-xs font-semibold text-slate-200 transition hover:border-brand-gold hover:text-brand-gold"
+            >
+              Open Route Link
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10 bg-brand-darker/80">
+    <div class="mx-auto grid max-w-7xl gap-8 px-4 py-10 sm:px-6 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
+      <div>
+        <h3 class="text-sm font-bold text-brand-gold">SAHIL ENTERPRISES LED SIGN BOARD</h3>
+        <p class="mt-3 text-sm text-slate-300">Premium LED Sign Board &amp; Shop Branding in Guwahati</p>
+        <a href="tel:+916001513483" class="mt-3 inline-block text-sm text-slate-100 hover:text-brand-gold">+91 6001513483</a>
+      </div>
+      <div>
+        <h4 class="text-sm font-semibold">Quick Links</h4>
+        <ul class="mt-3 space-y-2 text-sm text-slate-300">
+          <li><a href="#home" class="hover:text-brand-gold">Home</a></li>
+          <li><a href="#services" class="hover:text-brand-gold">Services</a></li>
+          <li><a href="#works" class="hover:text-brand-gold">Works</a></li>
+          <li><a href="#contact" class="hover:text-brand-gold">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-sm font-semibold">Services</h4>
+        <ul class="mt-3 space-y-2 text-sm text-slate-300">
+          <li>LED Display Board</li>
+          <li>ACP Cladding</li>
+          <li>Acrylic &amp; SS Letter</li>
+          <li>Neon Sign</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-sm font-semibold">Follow Us</h4>
+        <div class="mt-3 flex gap-3 text-slate-300">
+          <a href="#" aria-label="Facebook" class="rounded-full border border-white/15 p-2 hover:border-brand-gold hover:text-brand-gold">📘</a>
+          <a href="#" aria-label="Instagram" class="rounded-full border border-white/15 p-2 hover:border-brand-gold hover:text-brand-gold">📸</a>
+          <a href="#" aria-label="YouTube" class="rounded-full border border-white/15 p-2 hover:border-brand-gold hover:text-brand-gold">▶️</a>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-white/10 py-4 text-center text-xs text-slate-400">
+      © <span id="year"></span> SAHIL ENTERPRISES LED SIGN BOARD. All content reserved by AD SOLUTIONS.
+    </div>
+  </footer>
+
+  <div id="lightbox" class="fixed inset-0 z-[80] hidden items-center justify-center bg-black/90 p-4">
+    <button id="lightboxClose" class="absolute right-4 top-4 rounded-full border border-white/20 px-3 py-1 text-sm text-white">Close</button>
+    <img id="lightboxImage" src="" alt="Portfolio enlarged preview" class="max-h-[88vh] w-auto max-w-full rounded-lg object-contain" />
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+    const menuIcon = document.getElementById("menuIcon");
+    const links = mobileMenu.querySelectorAll("a[href^='#']");
+    menuBtn.addEventListener("click", () => {
+      const open = mobileMenu.classList.toggle("hidden");
+      menuBtn.setAttribute("aria-expanded", String(!open));
+      menuIcon.innerHTML = open
+        ? '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />'
+        : '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />';
+    });
+    links.forEach((link) => {
+      link.addEventListener("click", () => {
+        mobileMenu.classList.add("hidden");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />';
+      });
+    });
+
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImage = document.getElementById("lightboxImage");
+    const lightboxClose = document.getElementById("lightboxClose");
+    document.querySelectorAll(".lightbox-trigger").forEach((button) => {
+      button.addEventListener("click", () => {
+        lightboxImage.src = button.dataset.image;
+        lightbox.classList.remove("hidden");
+        lightbox.classList.add("flex");
+      });
+    });
+    const closeLightbox = () => {
+      lightbox.classList.add("hidden");
+      lightbox.classList.remove("flex");
+      lightboxImage.src = "";
+    };
+    lightboxClose.addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !lightbox.classList.contains("hidden")) closeLightbox();
+    });
+
+    // Progressive reveal animation for sections and cards.
+    const revealTargets = document.querySelectorAll(
+      ".section-fade, #services article, #why-us .rounded-xl, #testimonials article, #works .lightbox-trigger, #about .rounded-2xl, #contact .section-fade"
+    );
+    revealTargets.forEach((el, i) => {
+      el.classList.add("reveal-init");
+      if (el.matches("#services article, #why-us .rounded-xl, #testimonials article")) {
+        el.classList.add("lift-card");
+      }
+      el.style.transitionDelay = `${Math.min(i * 45, 260)}ms`;
+    });
+    const revealObserver = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("reveal-visible");
+          observer.unobserve(entry.target);
+        });
+      },
+      { threshold: 0.14, rootMargin: "0px 0px -40px 0px" }
+    );
+    revealTargets.forEach((el) => revealObserver.observe(el));
+
+    // Subtle hero parallax on scroll for a premium feel.
+    const heroBanner = document.getElementById("heroBanner");
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (heroBanner && !prefersReducedMotion) {
+      let ticking = false;
+      const updateHeroParallax = () => {
+        const scrollY = window.scrollY || window.pageYOffset;
+        const offset = Math.min(scrollY * 0.08, 26);
+        heroBanner.style.transform = `scale(1.09) translate3d(-1.2%, calc(-0.6% + ${offset}px), 0)`;
+        ticking = false;
+      };
+      window.addEventListener(
+        "scroll",
+        () => {
+          if (window.innerWidth < 768) return;
+          if (!ticking) {
+            requestAnimationFrame(updateHeroParallax);
+            ticking = true;
+          }
+        },
+        { passive: true }
+      );
+    }
+
+    const contactForm = document.getElementById("contactForm");
+    const feedback = document.getElementById("formFeedback");
+    contactForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const message = document.getElementById("message").value.trim();
+      const phonePattern = /^[0-9+\-\s()]{10,15}$/;
+
+      if (!name || !phone || !message) {
+        feedback.textContent = "Please fill out all fields.";
+        feedback.className = "text-sm text-red-400";
+        feedback.classList.remove("hidden");
+        return;
+      }
+      if (!phonePattern.test(phone.replace(/\s+/g, ""))) {
+        feedback.textContent = "Please enter a valid phone number.";
+        feedback.className = "text-sm text-red-400";
+        feedback.classList.remove("hidden");
+        return;
+      }
+
+      const encodedText = encodeURIComponent("Hello, my name is " + name + ". Phone: " + phone + ". Requirement: " + message);
+      feedback.textContent = "Looks good. Redirecting to WhatsApp...";
+      feedback.className = "text-sm text-emerald-400";
+      feedback.classList.remove("hidden");
+      window.open("https://wa.me/916001513483?text=" + encodedText, "_blank");
+      contactForm.reset();
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
